@@ -1,0 +1,8 @@
+label: HA User Guide
+isManual: true
+description: HA cluster installation and usage
+sections:
+  - label: HA Installation and Deployment
+    href: ./ha_installation_and_deployment.md
+  - label: HA Usage Examples
+    href: ./ha_usage_examples.md
