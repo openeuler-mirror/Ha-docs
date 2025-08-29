@@ -6,11 +6,11 @@
 
 ### 环境准备
 
-需要至少两台安装了openEuler 25.03 的物理机/虚拟机（现以两台为例），安装方法参考《[安装指南](../../installation_upgrade/installation/installation.md)》。
+需要至少两台安装了openEuler 25.03 的物理机/虚拟机（现以两台为例），安装方法参考[《安装指南》](https://docs.openeuler.openatom.cn/zh/docs/25.03/server/installation_upgrade/installation/installation-on-servers.html)。
 
 ### 修改主机名称及/etc/hosts文件
 
-**注**：两台主机均需要进行以下操作，现以其中一台为例，下文中使用的IP仅供参考。**
+**注：两台主机均需要进行以下操作，现以其中一台为例，下文中使用的IP仅供参考。**
 
 在使用HA软件之前，需要确认修改主机名并将所有主机名写入/etc/hosts文件中。
 
@@ -178,7 +178,7 @@ nodelist {
 
 ### 节点鉴权
 
-注：**任选一个节点上执行即可**
+**注：任选一个节点上执行即可。**
 
 ```sh
 # pcs host auth ha1 ha2
@@ -190,12 +190,12 @@ nodelist {
 
 - 以下界面为原生管理平台
 
-![](./figures/HA-login.png)
+    ![](./figures/HA-login.png)
 
-若安装社区新开发的管理平台请参考文档[https://gitee.com/openeuler/ha-api/blob/master/docs/build.md](https://gitee.com/openeuler/ha-api/blob/master/docs/build.md)
+    若安装社区新开发的管理平台请参考文档[https://gitee.com/openeuler/ha-api/blob/master/docs/build.md](https://gitee.com/openeuler/ha-api/blob/master/docs/build.md)。
 
 - 以下为社区新开发的管理平台
 
-![](./figures/HA-api.png)
+    ![](./figures/HA-api.png)
 
-想了解如何快速使用HA高可用集群，以及添加一个实例。请参考[HA的使用实例文档](./ha-usage-examples.md)。
+    想了解如何快速使用HA高可用集群，以及添加一个实例。请参考[HA的使用实例文档](./ha_usage_examples.md)。

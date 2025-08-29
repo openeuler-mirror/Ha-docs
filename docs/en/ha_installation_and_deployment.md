@@ -4,7 +4,7 @@ This document describes how to install and deploy an HA cluster.
 
 ## Installation and Deployment
 
-- Prepare the environment: At least two physical machines or VMs with openEuler installed are required. (This section uses two physical machines or VMs as an example.) For details about how to install openEuler 21.03, see the [_openEuler Installation Guide_](../../installation_upgrade/installation/installation.md).
+- Prepare the environment: At least two physical machines or VMs with openEuler installed are required. (This section uses two physical machines or VMs as an example.) For details about how to install openEuler 21.03, see the [_openEuler Installation Guide_](https://docs.openeuler.openatom.cn/en/docs/25.03/server/installation_upgrade/installation/installation-on-servers.html).
 
 ### Modifying the Host Name and the /etc/hosts File
 
@@ -196,4 +196,4 @@ For details about how to install the management platform newly developed by the 
 
 ![](./figures/HA-api.png)
 
-- For how to quickly use an HA cluster and add an instance, see the [HA Usage Example](./ha-usage-examples.md/).
+- For how to quickly use an HA cluster and add an instance, see the [HA Usage Example](./ha_usage_examples.md).
