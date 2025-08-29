@@ -1,8 +1,0 @@
-label: HA用户指南
-isManual: true
-description: 安装和使用 HA 高可用集群
-sections:
-  - label: HA 安装与部署
-    href: ./ha_installation_and_deployment.md
-  - label: HA 使用实例
-    href: ./ha_usage_examples.md
