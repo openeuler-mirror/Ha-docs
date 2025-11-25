@@ -57,7 +57,7 @@ gpgkey=http://repo.openeuler.org/openEuler-23.09/OS/$basearch/RPM-GPG-KEY-openEu
 ### 安装HA软件包组件
 
 ```sh
-# yum install -y corosync pacemaker pcs fence-agents fence-virt corosync-qdevice sbd drbd drbd-utils
+# yum install -y corosync pacemaker pcs fence-agents fence-virt corosync-qdevice sbd
 ```
 
 ### 设置hacluster用户密码

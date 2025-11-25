@@ -55,7 +55,7 @@ gpgkey=http://repo.openeuler.org/openEuler-23.09/OS/$basearch/RPM-GPG-KEY-openEu
 ### Installing the HA Software Package Components
 
 ```shell
-yum install -y corosync pacemaker pcs fence-agents fence-virt corosync-qdevice sbd drbd drbd-utils
+yum install -y corosync pacemaker pcs fence-agents fence-virt corosync-qdevice sbd
 ```
 
 ### Setting the hacluster User Password
